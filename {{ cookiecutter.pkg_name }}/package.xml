@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>{{ cookiecutter.pkg_name }}</name>
+  <version>0.0.1</version>
+  <description>{{ cookiecutter.description }}</description>
+
+  <maintainer email="{{ cookiecutter.author_email }}">{{ cookiecutter.author_name }}</maintainer>
+  <author email="{{ cookiecutter.author_email }}">{{ cookiecutter.author_name }}</author>
+
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+  <test_depend>ament_cmake_gtest</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

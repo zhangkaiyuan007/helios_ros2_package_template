@@ -1,0 +1,8 @@
+{
+  "pkg_name": "my_pkg",
+  "class_name": "MyClass",
+  "author_name": "you",
+  "author_email": "you@example.com",
+  "description": "TODO: Project Short Description",
+  "license": "Apache-2.0"
+}

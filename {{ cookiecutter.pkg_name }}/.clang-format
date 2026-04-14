@@ -1,0 +1,67 @@
+---
+BasedOnStyle: Google
+Standard: Auto
+
+# 基本格式
+ColumnLimit: 120
+IndentWidth: 2
+TabWidth: 2
+UseTab: Never
+MaxEmptyLinesToKeep: 1
+
+# 指针/引用
+PointerAlignment: Left
+DerivePointerAlignment: false
+
+# 大括号
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterCaseLabel: true
+  AfterClass: true
+  AfterControlStatement: true
+  AfterEnum: true
+  AfterFunction: true
+  AfterNamespace: true
+  AfterStruct: true
+  AfterUnion: true
+  BeforeCatch: true
+  BeforeElse: true
+  IndentBraces: false
+
+# 函数参数
+BinPackParameters: false
+AllowAllParametersOfDeclarationOnNextLine: false
+
+# 构造函数初始化列表
+BreakConstructorInitializersBeforeComma: true
+ConstructorInitializerAllOnOneLineOrOnePerLine: true
+ConstructorInitializerIndentWidth: 2
+
+# 模板
+AlwaysBreakTemplateDeclarations: true
+
+# 短语句折叠
+AllowShortBlocksOnASingleLine: true
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+
+# 其他
+AccessModifierOffset: -2
+IndentCaseLabels: true
+AlignTrailingComments: true
+SpaceBeforeParens: ControlStatements
+IndentWrappedFunctionNames: false
+AlignEscapedNewlines: Right
+
+# include 排序
+SortIncludes: true
+IncludeBlocks: Regroup
+IncludeCategories:
+  - Regex: '^<[a-z_]+>'     # 标准库 <vector> <string>
+    Priority: 1
+  - Regex: '^<.*>'           # 第三方库 <boost/...> <Eigen/...>
+    Priority: 2
+  - Regex: '^".*"'           # 本地头文件 "my_class.h"
+    Priority: 3
+...
